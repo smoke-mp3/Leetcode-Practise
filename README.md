@@ -8,6 +8,7 @@
 | [0067-add-binary](https://github.com/smoke-mp3/Leetcode-Practise/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/smoke-mp3/Leetcode-Practise/tree/master/0231-power-of-two) |
 | [0412-fizz-buzz](https://github.com/smoke-mp3/Leetcode-Practise/tree/master/0412-fizz-buzz) |
+| [1486-xor-operation-in-an-array](https://github.com/smoke-mp3/Leetcode-Practise/tree/master/1486-xor-operation-in-an-array) |
 | [2235-add-two-integers](https://github.com/smoke-mp3/Leetcode-Practise/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/smoke-mp3/Leetcode-Practise/tree/master/2469-convert-the-temperature) |
 ## String
@@ -22,6 +23,7 @@
 | ------- |
 | [0067-add-binary](https://github.com/smoke-mp3/Leetcode-Practise/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/smoke-mp3/Leetcode-Practise/tree/master/0231-power-of-two) |
+| [1486-xor-operation-in-an-array](https://github.com/smoke-mp3/Leetcode-Practise/tree/master/1486-xor-operation-in-an-array) |
 ## Simulation
 |  |
 | ------- |
